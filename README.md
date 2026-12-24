@@ -4,7 +4,7 @@ title: "Drawdown chart"
 summary: "A dashboard chart of one symbol: its closes, the drawdown from the running peak, the deepest drawdown and the bars since the peak."
 tags: [vth-community, dashboard, chart, risk]
 license: MIT
-support_url: https://github.com/EquitySI/equitysi-drawdown-chart/issues
+support_url: https://github.com/EquitySI/drawdown-chart/issues
 changelog:
   "1.0.0": "The first version: closes and drawdown from the running peak of one symbol, through host API 1 (market.read)."
 ---
